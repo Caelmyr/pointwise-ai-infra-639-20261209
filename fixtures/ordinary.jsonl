@@ -1,0 +1,2 @@
+{"manifest":{"abort":2,"probes":[{"base":0,"changes":{"k00":100,"k01":-100,"k02":0},"high":100,"low":-100,"name":"p0"}],"rack":"ordinary","slots":{"k00":"alpha","k01":"alpha","k02":"beta"},"ticks":5}}
+{"cancel_after":1,"manifest":{"abort":2,"probes":[{"base":0,"changes":{"k00":100,"k01":-100,"k02":0},"high":100,"low":-100,"name":"p0"}],"rack":"ordinary","slots":{"k00":"alpha","k01":"alpha","k02":"beta"},"ticks":5}}

@@ -1,0 +1,4 @@
+{"defer":"k00","manifest":{"abort":3,"probes":[{"base":0,"changes":{"k00":130,"k01":-130,"k02":0,"k03":0},"high":30,"low":-30,"name":"p0"}],"rack":"coupled","slots":{"k00":"alpha","k01":"alpha","k02":"beta","k03":"gamma"},"ticks":4}}
+{"defer":"k00","manifest":{"abort":3,"probes":[{"base":0,"changes":{"k00":130,"k01":-130,"k02":0,"k03":0},"high":30,"low":-30,"name":"p0"}],"rack":"split","slots":{"k00":"alpha","k01":"beta","k02":"alpha","k03":"gamma"},"ticks":4}}
+{"defer":"k01","manifest":{"abort":2,"probes":[{"base":0,"changes":{"k00":65,"k01":-65,"k02":0},"high":80,"low":-80,"name":"p0"}],"rack":"boundary","slots":{"k00":"alpha","k01":"alpha","k02":"beta"},"ticks":4}}
+{"defer":"k02","manifest":{"abort":2,"probes":[{"base":0,"changes":{"k00":49,"k01":49,"k02":-98},"high":98,"low":-98,"name":"p0"}],"rack":"rounding","slots":{"k00":"alpha","k01":"alpha","k02":"beta"},"ticks":5}}

@@ -1,0 +1,5 @@
+services:
+  kernel-rollout:
+    build: .
+    network_mode: none
+    stdin_open: true

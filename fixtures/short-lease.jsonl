@@ -1,0 +1,1 @@
+{"defer":"k02","manifest":{"abort":3,"probes":[{"base":0,"changes":{"k00":2,"k01":-2,"k02":3,"k03":-3,"k04":5,"k05":-5},"high":10,"low":-10,"name":"p0"}],"rack":"lease","slots":{"k00":"alpha","k01":"alpha","k02":"beta","k03":"beta","k04":"gamma","k05":"gamma"},"ticks":2}}
