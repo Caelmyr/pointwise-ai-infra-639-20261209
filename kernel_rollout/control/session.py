@@ -11,7 +11,8 @@ class Lease:
         self.lease = token('lease', body, generation)
         self.topology = Topology(manifest.slots)
         self.parity = parity_factory(manifest)
-        self.planner = plan_factory(self.topology, self.parity, manifest.abort)
+        self.planner = plan_factory(self.topology, self.parity, manifest.abort,
+                                     horizon=manifest.ticks)
         self.active = 0
         self.ticks = manifest.ticks
         self.credit = True
